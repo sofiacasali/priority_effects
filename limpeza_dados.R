@@ -95,7 +95,7 @@ remover <- c("Rocha", "Solo", "Necromassa")
 spp_plot <- spp_plot[, !names(spp_plot) %in% remover]
 
 names(spp_plot)
-str(spp_plot)
+str(spp_plot)#
 
 #Salvar em rds na pasta 'Efeitos de prioridade"
 #saveRDS(spp_plot, "C:/Users/soofi/OneDrive/Documentos/Doutorado UFSC 23-28/Cap 2/análises efeitos de prioridade")
