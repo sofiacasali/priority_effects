@@ -67,7 +67,7 @@ sort(unique(vegetation$species))
 
 # Juntando os dados por quadrado
 spp_plot <- dcast(vegetation,
-                  square ~ year ~ species, 
+                  square + year ~ species, 
                   value.var="coverage",
                   fun.aggregate=sum)
 
@@ -107,7 +107,9 @@ library(tidyr)
 
 str(spp_plot)
 
-richness <- specnumber(spp_plot[, 1:ncol(spp_plot)])
+spp_matrix <- spp_plot[, !names(spp_plot) %in% c("square", "year")]
+
+richness <- specnumber(spp_matrix)
 max(richness)
 min(richness)
 
