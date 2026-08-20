@@ -1,6 +1,6 @@
-#########################################
-### análise de efeitos de prioridade  ###
-#########################################
+###########################################
+### Limpeza de dados para análise de EP ###
+##########################################
 library(tidyr) # for dcast
 library(ggplot2)
 library(stringr)
@@ -61,7 +61,7 @@ vegetation$species <- trimws(vegetation$species)
 # Exibir a lista modificada
 print(vegetation$species)
 
-length(unique(vegetation$species)) #conferindo num de espécies, só houve uma redução de 2 espécies após a padronização
+length(unique(vegetation$species))
 
 sort(unique(vegetation$species))
 
